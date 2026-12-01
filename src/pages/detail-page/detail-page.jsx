@@ -8,7 +8,7 @@ function DetailPage({ addToCart }) {
 
     const { id } = useParams()
     const[count, setCount] = useState(1)
-    const finedProduct = product.find((item) => item.id == id)
+    const finedProduct = product.find((item) => item.id === id)
 
     function handleBuy() {
         addToCart(finedProduct, count)
