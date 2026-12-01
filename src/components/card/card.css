@@ -1,0 +1,38 @@
+.card{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.card img{
+    width: 100%;
+    border-radius: 20px;
+}
+
+.card p,
+.card h3 {
+    background-color: #fff;
+    color: black;
+}
+
+.card button:first-child{
+    background-color: #E23636;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 10px;
+}
+
+.card button:last-child{
+    background-color: white;
+    color: #E23636;
+    border: 1px solid #E23636;
+    padding: 8px 20px;
+    margin-left: 5px;
+    border-radius: 10px;
+}
+
+.card div{
+    background-color: #fff;
+    margin-top: 15px;
+}
+
